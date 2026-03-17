@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mục Lục Tự Luận - Phật Học Từ Xa</title>
+    <style>
+        :root {
+            --primary-color: #c98a44;
+            --secondary-color: #fdf8f5;
+            --bg-color: #f4ece4;
+            --text-color: #4a3f35;
+            --hover-color: #ad7436;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-bottom: 20px;
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: color 0.3s ease;
+        }
+
+        .back-link:hover {
+            color: var(--hover-color);
+            text-decoration: underline;
+        }
+
+        h1 {
+            text-align: center;
+            color: var(--primary-color);
+            margin-top: 0;
+            margin-bottom: 40px;
+            font-size: 2rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 15px;
+        }
+
+        .question-list {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .question-card {
+            display: block;
+            text-decoration: none;
+            background-color: var(--secondary-color);
+            border-left: 5px solid var(--primary-color);
+            border-radius: 8px;
+            padding: 25px 30px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+            color: var(--text-color);
+        }
+
+        .question-card:hover {
+            transform: translateX(5px);
+            box-shadow: 0 5px 15px rgba(193, 150, 106, 0.15);
+            background-color: #faeedf;
+        }
+
+        .question-card h2 {
+            margin: 0 0 10px 0;
+            color: #8c5a2b;
+            font-size: 1.2rem;
+        }
+
+        .question-card p {
+            margin: 0;
+            font-size: 1.05rem;
+            line-height: 1.5;
+        }
+
+        /* Thêm mũi tên nhỏ bên phải để biểu thị đây là một link */
+        .question-card .arrow {
+            display: block;
+            text-align: right;
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            margin-top: 10px;
+            transition: transform 0.3s ease;
+        }
+
+        .question-card:hover .arrow {
+            transform: translateX(5px);
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            font-size: 0.9rem;
+            color: #888;
+            border-top: 1px solid #eee;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <a href="giua-ky-3.html" class="back-link">← Quay lại danh sách môn học</a>
+        
+        <h1>Danh Sách Ôn Tập Tự Luận</h1>
+        
+        <div class="question-list">
+            <a href="https://lelevietnam99.github.io/kinh_a_ham_3_gk_tuluan_c1/" class="question-card">
+                <h2>Câu 1:</h2>
+                <p>Phân tích vai trò và sự tương hỗ giữa Tứ chúng (Tỳ-kheo, Tỳ-kheo-ni, Nam cư sĩ, Nữ cư sĩ) trong việc duy trì và bảo vệ Chánh pháp qua các phẩm Đệ Tử.</p>
+                <span class="arrow">→</span>
+            </a>
+
+            <a href="https://lelevietnam99.github.io/kinh_a_ham_3_gk_tuluan_c2/" class="question-card">
+                <h2>Câu 2:</h2>
+                <p>Phân tích ý nghĩa của hình ảnh "tấm vải sạch" và "tấm vải dơ" trong việc tiếp nhận Chánh pháp. Làm thế nào để tịnh hóa nội tâm trước 21 món phiền não?</p>
+                <span class="arrow">→</span>
+            </a>
+
+            <a href="https://lelevietnam99.github.io/kinh_a_ham_3_gk_tuluan_c3/" class="question-card">
+                <h2>Câu 3:</h2>
+                <p>Phân tích quan điểm của Đức Phật về phước và vô phước trong bài kinh Tạo Phước. Vì sao người tu không nên sợ phước mà phải sợ vô phước?</p>
+                <span class="arrow">→</span>
+            </a>
+        </div>
+
+        <footer>
+            <p>&copy; 2026 Tài liệu ôn thi Phật Học Từ Xa</p>
+        </footer>
+    </div>
+
+</body>
+</html>
